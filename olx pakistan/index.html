@@ -1,0 +1,312 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <title>Olx Pakistan</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="navbartop">
+                <div class="navtop">
+                    <div class="navone">
+                        <div class="logo">
+                            <img src="logo.png" alt="">
+                        </div>
+                        <div class="head-location">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="pakistan">
+                            <i class=" loacation-down fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="head-search">
+                            <input type="search" name="" id="" placeholder="Find cars  mobiles and much more ">
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="lang">
+                            <p>English</p>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="Login">
+                            <p>Login</p>
+                        </div>
+                        <div class="selbtn">
+                         <p><i class="fa-solid fa-plus"></i></p>   
+                        </div>
+                    </div>
+                    <div class="navtwo">
+                    <div class="all-cat">
+                        <p>All Catagories</p>
+                         <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                    <a href="#">Cars</a>
+                    <a href="#">Motorcycles</a>
+                    <a href="#">Mobile phones</a>
+                    <a href="#">For sale: House and Appartments</a>
+                    <a href="#">Scooters</a>
+                    <a href="#">Commercial and other Vehicles</a>
+                    <a href="#">For rent:House and Appartments</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+</html> -->
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OLX‑Style Home (Clone) — Be Coder BD Inspired</title>
+  <style>
+    /* ====== Reset & Fonts ====== */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:'Poppins',system-ui,Arial,sans-serif;color:#111}
+    a{text-decoration:none;color:inherit}
+
+    /* ====== Variables ====== */
+    :root{
+      --primary:#ff6a00; /* orange */
+      --muted:#f3f4f6;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 6px 18px rgba(13,38,59,0.08);
+    }
+
+    /* ====== Header ====== */
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:linear-gradient(90deg,#ffffff,#fbfbfb);box-shadow:var(--shadow);position:sticky;top:0;z-index:60}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:8px;background:var(--primary);display:grid;place-items:center;color:#fff;font-weight:700}
+    .brand h1{font-size:18px}
+
+    .searchbar{flex:1;display:flex;align-items:center;gap:10px;margin:0 18px}
+    .search-input{display:flex;align-items:center;background:#fff;border-radius:8px;padding:8px;border:1px solid #e6e6e6;flex:1}
+    .search-input input{border:0;outline:0;flex:1;padding:8px;font-size:15px}
+    .search-input .cat{min-width:110px;padding:8px;border-right:1px solid #eee}
+    .search-actions{display:flex;gap:8px}
+    .btn{background:var(--primary);color:#fff;padding:10px 14px;border-radius:8px;font-weight:600;border:0;cursor:pointer}
+    .ghost{background:transparent;border:1px solid #e6e6e6;padding:8px 12px;border-radius:8px}
+
+    .nav-actions{display:flex;gap:10px;align-items:center}
+    .hamburger{display:none;border:0;background:transparent;font-size:22px}
+
+    /* ====== Hero ====== */
+    .hero{padding:28px 18px;background:linear-gradient(180deg,#fff,#fafafa)}
+    .hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:20px}
+    .hero-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .category{display:flex;gap:12px;align-items:center;padding:10px;border-radius:8px;background:var(--muted)}
+    .category img{width:46px;height:46px;border-radius:8px;object-fit:cover}
+
+    /* ====== Listings & Cards ====== */
+    .listings{max-width:1180px;margin:20px auto;padding:0 18px}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #f0f0f0}
+    .card img{width:100%;height:160px;object-fit:cover}
+    .card-body{padding:12px}
+    .price{font-weight:700;color:#111}
+    .meta{font-size:13px;color:#777;margin-top:6px}
+
+    /* ====== Sidebar ====== */
+    .sidebar .box{background:var(--card);padding:12px;border-radius:10px;box-shadow:var(--shadow);margin-bottom:12px}
+    .quick-links{display:flex;flex-direction:column;gap:8px}
+    .quick-links a{padding:10px;border-radius:8px;border:1px dashed #eee;text-align:center}
+
+    /* ====== Footer ====== */
+    footer{background:#0b1220;color:#d7dbe0;padding:28px 18px;margin-top:28px}
+    footer .wrap{max-width:1180px;margin:0 auto;display:flex;gap:20px;flex-wrap:wrap}
+    footer .col{flex:1;min-width:180px}
+
+    /* ====== Responsive ====== */
+    @media (max-width:1100px){
+      .hero-inner{grid-template-columns:1fr 320px}
+      .cards{grid-template-columns:repeat(3,1fr)}
+    }
+    @media (max-width:860px){
+      .searchbar{display:none}
+      .hamburger{display:block}
+      .hero-inner{grid-template-columns:1fr}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .topbar{padding:12px}
+    }
+    @media (max-width:520px){
+      .cards{grid-template-columns:1fr}
+      .categories{grid-template-columns:repeat(2,1fr)}
+      .brand h1{font-size:16px}
+      .logo{width:40px;height:40px}
+    }
+
+    /* small helpers */
+    .muted{color:#666}
+    .center{display:flex;align-items:center;justify-content:center}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">OLX</div>
+      <h1>OLX Clone</h1>
+    </div>
+
+    <button class="hamburger" aria-label="open menu" onclick="toggleMobile()">☰</button>
+
+    <div class="searchbar" role="search">
+      <div class="search-input">
+        <div class="cat">All categories ▾</div>
+        <input type="search" placeholder="Find cars, phones, jobs and more" aria-label="search"/>
+        <button class="ghost">Search</button>
+      </div>
+      <div class="search-actions">
+        <button class="ghost">Login</button>
+        <button class="btn">+ Post</button>
+      </div>
+    </div>
+
+    <nav class="nav-actions">
+      <a class="ghost" href="#">Saved</a>
+      <a class="ghost" href="#">Messages</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-card">
+            <h2 style="margin-bottom:8px">Find anything — fast</h2>
+            <p class="muted" style="margin-bottom:12px">Browse categories or search for an item — local to you.</p>
+
+            <div class="categories">
+              <div class="category"><img src="https://images.unsplash.com/photo-1581291519195-ef11498d1cf5?q=80&w=400&auto=format&fit=crop" alt="car"><div><strong>Cars</strong><div class="muted">1200 listings</div></div></div>
+              <div class="category"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=400&auto=format&fit=crop" alt="phone"><div><strong>Phones</strong><div class="muted">520 listings</div></div></div>
+              <div class="category"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=400&auto=format&fit=crop" alt="furniture"><div><strong>Furniture</strong><div class="muted">300 listings</div></div></div>
+              <div class="category"><img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=400&auto=format&fit=crop" alt="bike"><div><strong>Bikes</strong><div class="muted">210 listings</div></div></div>
+              <div class="category"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=400&auto=format&fit=crop" alt="jobs"><div><strong>Jobs</strong><div class="muted">90 listings</div></div></div>
+              <div class="category"><img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=400&auto=format&fit=crop" alt="house"><div><strong>Property</strong><div class="muted">410 listings</div></div></div>
+            </div>
+
+          </div>
+
+          <div style="height:16px"></div>
+
+          <div class="hero-card">
+            <h3 style="margin-bottom:8px">Featured</h3>
+            <div class="grid-3">
+              <div style="background:var(--muted);padding:10px;border-radius:10px">Featured 1</div>
+              <div style="background:var(--muted);padding:10px;border-radius:10px">Featured 2</div>
+              <div style="background:var(--muted);padding:10px;border-radius:10px">Featured 3</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="box">
+            <h4 style="margin-bottom:8px">Quick actions</h4>
+            <div class="quick-links">
+              <a href="#">Sell an item</a>
+              <a href="#">My listings</a>
+              <a href="#">Saved searches</a>
+            </div>
+          </div>
+
+          <div class="box">
+            <h4 style="margin-bottom:8px">Location</h4>
+            <p class="muted">Karachi, Pakistan</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="listings">
+      <h2 style="margin-bottom:12px">Latest listings</h2>
+      <div class="cards" id="cards">
+        <!-- JS will duplicate cards to simulate many items -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="col">
+        <h3>OLX Clone</h3>
+        <p class="muted">This is an educational clone (layout + responsive) inspired by the linked tutorial.</p>
+      </div>
+      <div class="col">
+        <h4>Company</h4>
+        <p class="muted">About • Careers • Blog</p>
+      </div>
+      <div class="col">
+        <h4>Support</h4>
+        <p class="muted">Help • Safety • Privacy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple JS to populate cards and mobile menu handling
+    const items = [
+      {title:'iPhone 12 - Good Condition', price:'PKR 95,000', img:'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop', meta:'Karachi • 2 days ago'},
+      {title:'Honda Civic 2012', price:'PKR 1,450,000', img:'https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=800&auto=format&fit=crop', meta:'Karachi • 5 days ago'},
+      {title:'Wooden Dining Table', price:'PKR 32,000', img:'https://images.unsplash.com/photo-1505691723518-36a2a8d0c7c9?q=80&w=800&auto=format&fit=crop', meta:'Lahore • 3 days ago'},
+      {title:'Yamaha Bike', price:'PKR 110,000', img:'https://images.unsplash.com/photo-1519741490285-5b4f7a6b6fdf?q=80&w=800&auto=format&fit=crop', meta:'Islamabad • 1 week ago'},
+      {title:'2 Bed Apartment', price:'PKR 21,000,000', img:'https://images.unsplash.com/photo-1560184897-6a4c6b0efb6a?q=80&w=800&auto=format&fit=crop', meta:'Karachi • 4 days ago'},
+      {title:'Gaming Laptop', price:'PKR 190,000', img:'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop', meta:'Lahore • 2 days ago'}
+    ];
+
+    const cardsWrap = document.getElementById('cards');
+    function makeCard(it){
+      const el = document.createElement('article');
+      el.className = 'card';
+      el.innerHTML = `<img src="${it.img}" alt="${it.title}" />
+        <div class="card-body">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="max-width:70%"><strong>${it.title}</strong><div class="meta">${it.meta}</div></div>
+            <div class="price">${it.price}</div>
+          </div>
+        </div>`;
+      return el;
+    }
+
+    // populate several cards
+    for(let i=0;i<12;i++){
+      const item = items[i % items.length];
+      cardsWrap.appendChild(makeCard(item));
+    }
+
+    // Mobile menu: when hamburger clicked, show a simple overlay
+    function toggleMobile(){
+      const existing = document.getElementById('mobileOverlay');
+      if(existing){ existing.remove(); return }
+      const overlay = document.createElement('div');
+      overlay.id = 'mobileOverlay';
+      overlay.style.position='fixed';overlay.style.top=0;overlay.style.left=0;overlay.style.right=0;overlay.style.bottom=0;overlay.style.background='rgba(0,0,0,0.6)';overlay.style.zIndex=120;
+      overlay.innerHTML = `<div style="width:280px;max-width:80%;height:100%;background:#fff;padding:18px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><strong>Menu</strong><button onclick="toggleMobile()">✕</button></div>
+        <nav style="display:flex;flex-direction:column;gap:8px">
+          <a href="#">Home</a>
+          <a href="#">Cars</a>
+          <a href="#">Phones</a>
+          <a href="#">Jobs</a>
+          <a href="#">Post an Ad</a>
+        </nav>
+      </div>`;
+      overlay.addEventListener('click', e => { if(e.target===overlay) overlay.remove() });
+      document.body.appendChild(overlay);
+    }
+
+    // small: lazy image replacement for better perf (optional)
+    document.addEventListener('DOMContentLoaded',()=>{
+      document.querySelectorAll('.card img').forEach(img=>{img.loading='lazy'});
+    });
+  </script>
+</body>
+</html>
